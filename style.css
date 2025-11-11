@@ -1,0 +1,52 @@
+body{
+
+    background-color: #12121f;
+    color:#ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin: 60px;
+
+}
+
+
+.container{
+
+    background-color: #1f1f38;
+    border-radius: 10px;
+    width: 320px;
+    margin: 0 auto;
+    padding: 25px;
+    box-shadow: 0 0 15px rgba( 0,0,0,0);
+}
+
+button{
+
+    background-color: #4cef50;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+
+}
+
+button:hover {
+    background-color: #3f9c44;
+    transform: scale(5px);
+
+}
+
+
+#diceResults {
+    margin-top: 20px;
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+
+#total{
+    margin-top: 15px;
+    font-size: 20px;
+    color: #ffcc00;
+}
